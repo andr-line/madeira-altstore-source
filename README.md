@@ -1,5 +1,7 @@
 # Madeira AltStore Source (Unofficial)
 
+The code in this repo was largely made using ChatGPT.
+
 An unofficial AltStore Classic source for [Madeira](https://github.com/willfaust/Madeira). Downloads link directly to official GitHub release IPAs; no rehosting or modifications.
 
 **To install:** Add `https://YOUR-USERNAME.github.io/madeira-altstore-source/source.json` to AltStore Classic sources (replace YOUR-USERNAME).
