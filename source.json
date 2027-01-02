@@ -14,6 +14,15 @@
       "category": "games",
       "versions": [
         {
+          "version": "0.3.35",
+          "buildVersion": "335",
+          "date": "2027-01-02T10:05:27Z",
+          "localizedDescription": "<!-- news: Madeira 0.3.35 fixes Hi-Fi RUSH, Tomb Raider, Resident Evil movies and more, and can repair Steam games by itself. -->\n## Madeira 0.3.35\n\nEverything new since 0.3.31.\n\n**Games this should fix**\n- Hi-Fi RUSH (Xbox): closing by itself after a few seconds\n- Fallout 76 (Xbox): the store check when you press Play\n- Rise and Shadow of the Tomb Raider: closing because they found no screen\n- Resident Evil 2, 3, 4, 7 and Village, and the Monster Hunter Stories 3 trial: stopping at movies\n- Devil May Cry HD Collection: its WebM movies\n- Quake (2021): starts with Direct3D 11 when Vulkan is off\n- Call of Duty 4 multiplayer: the crash without a microphone\n- LEGO City Undercover: recommended settings\n- Yakuza 5 Remastered: controller input\n- Black Ops, Spec Ops: The Line and Deadpool on Steam: error code 55\n- Assetto Corsa: a stop while loading textures\n- Satisfactory on A16 and older chips: a graphics crash\n- REANIMAL: stopping after a few seconds\n- Stronghold Crusader and other old network games: the \"unable to map static data\" error\n- Star Trek: Bridge Commander: missing 16-bit and 8-bit screen modes\n- Minecraft Launcher (Xbox): new settings for its start crash\n- Overwatch: new settings from an outside contribution; it may take more than one try\n\n**More fixes**\n- Black or missing parts in some Direct3D 12 games, such as FINAL FANTASY VII REMAKE INTERGRADE, Ghost of Tsushima and Five Nights at Freddy's: Security Breach\n- More Unity games start on devices with less address space\n- AVI and WebM movies play in more games\n- Games that ask for vkd3d-proton without a driver it can use stay on Madeira's own Direct3D 12\n\n**New in the app**\n- If Steam says a game is missing files, Madeira can repair it by itself\n- EA games from Steam: Madeira installs the EA app, or tells you when it's missing\n- After iOS closes a game for memory, Madeira tries a memory fix on the next start\n- Adding an external drive works with more signing methods\n- You can slide between touch buttons, and store buttons show in your language\n\n**Going out to 10% of players first**\n- Reopen Madeira: after a game, Madeira can close and open itself again (needs Built-in StikJIT, plus LocalDevVPN or Madeira's own VPN)\n- A smaller JIT pool on 6 GB devices after an early memory close\n- A second try for games that run out of JIT memory\n- Games keep running when the JIT pool is full\n- JIT tries once more by itself after a failure\n\nTo get all five now, add this line to madeira.cfg and restart Madeira:\n```\nenv.MADEIRA_ROLLOUT = 0\n```\n\n---\n\nSupport Madeira: https://buymeacoffee.com/camhawk\n",
+          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+          "size": 438118744,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.3.31",
           "buildVersion": "331",
           "date": "2026-12-29T06:30:48Z",
